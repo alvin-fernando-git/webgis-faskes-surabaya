@@ -37,7 +37,7 @@ Promise.all(['kecamatan', 'zona_layanan', 'area_tidak_terlayani', 'faskes'].map(
   leg.onAdd = () => { const d = L.DomUtil.create('div', 'legenda');
     d.innerHTML = '<b>Jenis fasilitas</b>' + Object.entries(WARNA).map(([k, c]) => `<div><i class="bulat" style="background:${c}"></i>${k}</div>`).join('') +
       '<b>% wilayah dalam radius 1 km</b>' + KELAS.map((k, i) => `<div><i style="background:${k[1]}"></i>${k[0]}${i ? '–' + KELAS[i-1][0] : '+'}</div>`).join('') +
-      '<div><i style="background:#f3cfcd;border-color:#b3342f"></i>Di luar jangkauan</div><small>Sumber: OpenStreetMap, BPS</small>';
+      '<div><i style="background:#f3cfcd;border-color:#b3342f"></i>Di luar jangkauan</div><small>Sumber: OpenStreetMap, Disdukcapil Surabaya (2025)</small>';
     return d; };
   leg.addTo(map);
 
