@@ -1,0 +1,15 @@
+:root{--ink:#17313a;--paper:#f4f7f6;--line:#cfdad7}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font:15px/1.4 system-ui,"Segoe UI",sans-serif;color:var(--ink)}
+body{display:flex;flex-direction:column}
+header{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center;justify-content:space-between;padding:.6rem 1rem;background:var(--ink);color:#fff}
+h1{margin:0;font-size:1.05rem;font-weight:600}
+#cari{flex:0 1 280px;min-width:180px;padding:.45rem .7rem;border:0;border-radius:6px;font:inherit}
+#cari:focus-visible{outline:2px solid #7cbf9e}
+#map{flex:1;min-height:0}
+#pesan{position:fixed;inset:auto 1rem 1rem;margin:0;padding:.8rem 1rem;background:#fff3cd;border:1px solid #e5c76b;border-radius:6px;z-index:2000}
+.legenda{background:#fff;padding:.6rem .8rem;border-radius:6px;box-shadow:0 1px 5px rgba(0,0,0,.3);font-size:13px;max-width:230px}
+.legenda b{display:block;margin:.4rem 0 .2rem}.legenda b:first-child{margin-top:0}
+.legenda i{display:inline-block;width:14px;height:14px;margin-right:6px;vertical-align:-2px;border:1px solid #6b7b80}
+.legenda i.bulat{border-radius:50%}
+@media (max-width:600px){h1{font-size:.95rem}#cari{flex-basis:100%}.legenda{font-size:12px;max-width:170px}}
